@@ -1,0 +1,16 @@
+name: Package posts
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "_posts/**"
+
+jobs:
+  package:
+    uses: many-blogs/.github/.github/workflows/package-jekyll-posts.yml@main
+    with:
+      site_id: muse-bridge
+      builders_dir: ""
+    permissions:
+      contents: write
