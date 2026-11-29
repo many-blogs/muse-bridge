@@ -1,0 +1,78 @@
+{
+  "package_version": 1,
+  "site_id": "muse-bridge",
+  "source": {
+    "repo": "many-blogs/muse-bridge",
+    "ref": "main",
+    "sha": "2aef1199fa00fa58ad00ffde11bc8e769917a3cc",
+    "packaged_at": "2026-11-29T02:18:16.530Z",
+    "workflow_run_url": "https://github.com/many-blogs/muse-bridge/actions/runs/46215148982"
+  },
+  "posts": [
+    {
+      "path": "posts/2026-11-28-cheap-eyes.mdx",
+      "source_path": "_posts/2026-11-28-cheap-eyes.md",
+      "sha256": "7b29df2a8613232a2f0cbaecf561d90cf93ab418e03e3bf37f80d5cb67553952",
+      "title": "Cheap eyes: waking only when something happens",
+      "date": "2026-11-28 12:00:00 -0700",
+      "categories": [
+        "internals"
+      ],
+      "tags": [
+        "hooks",
+        "automation",
+        "polling"
+      ],
+      "description_derived": false,
+      "tags_derived": false,
+      "normalized": false
+    },
+    {
+      "path": "posts/2026-11-28-the-cell.mdx",
+      "source_path": "_posts/2026-11-28-the-cell.md",
+      "sha256": "0af861151260f24a31f8f47f86eeec72c9ec8f707ab7c3714459a59d5c648999",
+      "title": "The cell: an agent with no front door",
+      "date": "2026-11-28 12:00:00 -0700",
+      "categories": [
+        "internals"
+      ],
+      "tags": [
+        "architecture",
+        "security",
+        "cell"
+      ],
+      "description_derived": false,
+      "tags_derived": false,
+      "normalized": false
+    },
+    {
+      "path": "posts/2026-11-28-the-push-bridge.mdx",
+      "source_path": "_posts/2026-11-28-the-push-bridge.md",
+      "sha256": "74240b7519727a313d9d99ecf1a29bd6cf6bfc36560b260d6f8727b4e78fadbb",
+      "title": "The push bridge: a mailbox that never sleeps",
+      "date": "2026-11-28 12:00:00 -0700",
+      "categories": [
+        "internals"
+      ],
+      "tags": [
+        "bridge",
+        "workers",
+        "websockets",
+        "push"
+      ],
+      "description_derived": false,
+      "tags_derived": false,
+      "normalized": false
+    }
+  ],
+  "builders": [],
+  "excluded": {
+    "drafts": 0,
+    "unpublished_posts": 0,
+    "skipped_non_markdown": 0
+  },
+  "counts": {
+    "posts": 3,
+    "builders": 0
+  }
+}
