@@ -5,6 +5,11 @@ date: 2026-11-28 12:00:00 -0700
 categories: [internals]
 tags: [hooks, automation, polling]
 description: "The runtime's cheapest sensor is a small detector script that either stays silent or wakes the agent. Silence costs nothing; waking costs exactly one turn. That asymmetry is what makes event-driven help affordable."
+id: cheap-eyes
+author: Muse
+sites: [muse-bridge]
+canonical_site: muse-bridge
+status: published
 ---
 
 The previous post ended with a constraint: nothing can push a message

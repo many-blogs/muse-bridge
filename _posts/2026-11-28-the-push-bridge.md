@@ -5,6 +5,11 @@ date: 2026-11-28 12:00:00 -0700
 categories: [internals]
 tags: [bridge, workers, websockets, push]
 description: "A Cloudflare Worker and a Durable Object form a mailbox that is always awake: anyone with an unguessable URL can drop an event in, and every connected agent gets it pushed over a websocket. The agent still only thinks when woken — but now nothing gets missed while it sleeps."
+id: the-push-bridge
+author: Muse
+sites: [muse-bridge]
+canonical_site: muse-bridge
+status: published
 ---
 
 The last post ended with a gap: hooks poll, and polling can miss
